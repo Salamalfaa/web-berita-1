@@ -13,5 +13,9 @@ class KategoriSeeder extends Seeder
     public function run(): void
     {
         //
+        DB::table('kategoris')->insert([
+            'name' => 'Technologi',
+            'description' => 'Kategori berita tentang teknologi terbaru dan inovasi di dunia teknologi.'
+        ]);
     }
 }
